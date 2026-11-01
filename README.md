@@ -170,6 +170,8 @@ Les paquets publiés sont archivés dans `TheGang/artifacts/release_vX.Y.Z` ;
 
 ## Bots et jeu hors ligne
 
+Disponibles depuis la **v0.2.0** : voir [les notes de mise à jour](docs/releases/v0.2.0.md).
+
 Le menu **Jouer hors ligne · Avec des bots** permet de jouer sans Internet ni tunnel.
 Au salon, l’hôte choisit les bots avant le départ, en local comme en ligne.
 Voir [le fonctionnement et l’architecture des bots](docs/bots.md).
